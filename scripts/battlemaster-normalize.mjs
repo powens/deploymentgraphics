@@ -302,38 +302,19 @@ function partExtent(part) {
   };
 }
 
-/**
- * W2: the composite-frame correction from a *mirrored* feature's `position` to
- * its roof centre: (I - S) . roofCentre, where S is the feature's mirror alone,
- * raised into the composite frame by the feature's rotation. Zero for an
- * unmirrored feature (903 of 904). Not the full `poseMatrix`: rotation is not
- * what upstream mis-anchors, and that would fire on all 96 rotated features.
- *
- * One instance ships: the generator in
- * `bm-composite-smallrect-generator-updown-flip-3db57df624`, stored at
- * x = -4.566281. Four independent measurements put it at -0.066281:
- *
- *   - its unmirrored sibling `...-updown-bfbe6a06e7` maps onto it exactly
- *     under x -> 6.003 - x and reads +0.066281;
- *   - the stored value is off by exactly 4.5in, the generator's roof width;
- *   - as stored, it hangs 3.7in outside its own parent outline;
- *   - the pre-pull corpus puts both generators of `bm-purge-vs-recon-01`
- *     4.500in from the uncorrected anchor.
- *
- * No single anchor convention yields both this and the unmirrored case, so it
- * reads as an upstream exporter bug. With one instance this rule cannot be
- * told from one in the roof's *width* (the roof starts at x = 0); a second
- * mirrored part would separate them, and `parts sit inside the composite that
- * contains them` in battlemaster-registration.test.mjs would notice.
+/*
+ * W2 (removed): upstream used to mis-anchor a *mirrored* feature, storing the
+ * generator in `bm-composite-smallrect-generator-updown-flip-3db57df624` at
+ * x = -4.566281, exactly its 4.5in roof width off the -0.066281 its
+ * unmirrored sibling implies, and 3.7in outside its own parent outline. A
+ * correction, (I - S) . roofCentre, compensated. Since 40kdc-data `4f06f681`
+ * upstream ships -0.066281 itself, and the newly mirrored short-barriers in
+ * the LongLine Tower composites sit where their unmirrored predecessors did,
+ * so a mirrored feature's `position` now anchors the same way as any other.
+ * If a mirrored part ever drifts out of its parent again (`parts sit inside
+ * the composite that contains them` in battlemaster-registration.test.mjs),
+ * suspect this convention first.
  */
-function mirrorAnchorFix(part, feature) {
-  const roof = boundsCentre(footprintPolygon(part.footprint));
-  const reflected = matvec(poseMatrix({ mirror: feature.mirror }), roof);
-  return matvec(poseMatrix({ rotation_degrees: feature.rotation_degrees }), {
-    x: roof.x - reflected.x,
-    y: roof.y - reflected.y,
-  });
-}
 
 /**
  * Inverse of an orthogonal 2x2, i.e. its transpose. Checked, since a
@@ -502,12 +483,8 @@ export function normalizeLayout(layout, templatesById) {
       // oriented, not as drawn. Zero for a rectangle.
       const S = matvec(A, anchorOffset(footprint));
       // Undo V so the child lands at M . feature.position whatever the
-      // variant. `fix` corrects a mirrored feature's anchor (W2).
-      const fix = mirrorAnchorFix(upstream, feature);
-      const anchor = matvec(Vinv, {
-        x: feature.position.x + fix.x,
-        y: feature.position.y + fix.y,
-      });
+      // variant.
+      const anchor = matvec(Vinv, feature.position);
       const child = {
         id: `${piece.id}-${feature.id}`,
         name: feature.id,

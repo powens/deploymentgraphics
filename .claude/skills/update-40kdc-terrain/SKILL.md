@@ -156,12 +156,14 @@ It throws loudly rather than guessing on:
   would drop it`) — this guard has already earned itself once. Upstream started shipping a
   feature-level `mirror`, which is exactly the axis `K` controls; without the guard it would
   have been dropped in silence and emitted a child of the wrong chirality while every test
-  still passed. Handle the field, don't widen `FEATURE_KEYS` to silence it. `mirror` also
-  carries an anchor trap: on a mirrored feature upstream's `position` is not the roof centre
-  it is everywhere else, and `mirrorAnchorFix` corrects it. The registration suite cannot
-  catch a wrong reading — it builds its truth piece through the same rule — so check a
-  mirrored part against its unmirrored sibling composite and against containment in its own
-  parent outline. See W2.
+  still passed. Handle the field, don't widen `FEATURE_KEYS` to silence it. `mirror` has
+  also carried an anchor trap: upstream once stored its one mirrored feature 4.5in (its roof
+  width) off, and a `mirrorAnchorFix` (W2) corrected it. Since 40kdc-data `4f06f681` upstream
+  anchors a mirrored feature like any other, and W2 is gone: left in, it pushed the newly
+  mirrored LongLine Tower barricades 3.6in out of their parents. Containment in the parent
+  outline is what caught it, so if a mirrored part drifts again, check it against its
+  unmirrored sibling composite and that test before touching anything else. The normalizer
+  keeps the history where W2 used to be.
 - **Composite footprint that will not fit its class reference** (`composite … is not a rigid
   transform of the <class> reference … (best fit …in)`) — a converter throw from
   `fitVariant`, so `pnpm convert:40kdc` aborts before any YAML is written. There is no
@@ -195,7 +197,12 @@ It throws loudly rather than guessing on:
   to fit against`) — converter throws from `fitVariant`. The first means a new size class
   needs a `CLASS_REFERENCE` row; the other two mean upstream dropped or emptied the
   composite a class is pinned against, which needs a new reference derived against the
-  pre-pull rendering rather than picked.
+  pre-pull rendering rather than picked. The exception is a **re-hash**: part ids carry a
+  content hash, so editing a composite's `features[]` gives it a new id. If the new
+  composite's `footprint` is byte-identical to the old reference's, pin the new id at the
+  same variant. `fitVariant` reads only the footprint, so nothing re-registers (40kdc-data
+  `4f06f681` re-hashed both LongLine references this way). Compare the footprints
+  byte for byte before relying on it.
 - **Re-registered class** — a *test* failure in `scripts/battlemaster-registration.test.mjs`
   (`accounts for every composite footprint as a registered rigid variant`). The fit above
   only says each composite is *some* rigid transform of its reference; this pins which of

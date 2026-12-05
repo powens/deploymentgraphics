@@ -147,7 +147,7 @@ describe("registration tables", () => {
   // A failed fit throws inside the module, naming the composite. Read the
   // variant each composite registered at back off its emitted area.
   it("accounts for every composite footprint as a registered rigid variant", () => {
-    expect(composites).toHaveLength(52);
+    expect(composites).toHaveLength(51);
     const out = normalizeLayout(everyComposite(), byId);
     // Each area carries its V alone, since the piece has no rotation of its own.
     const areas = out.pieces.filter((p) => p.piece_type === "area");
@@ -165,7 +165,7 @@ describe("registration tables", () => {
     });
     expect(registered).toEqual({
       BigRect: { 180: 25, "180.horizontal": 5 },
-      LongLine: { 0: 2 },
+      LongLine: { 0: 1 },
       LongLineTower: { "0.horizontal": 1 },
       ShortLine: { 180: 4, "180.horizontal": 2 },
       SmallRect: { 0: 6, "0.horizontal": 3 },
@@ -183,8 +183,8 @@ describe("registration tables", () => {
   const orientations = (layout) => {
     const out = normalizeLayout(layout, byId);
     const children = out.pieces.filter((p) => p.piece_type === "feature");
-    // 96 parts, less the two dropped `pipes`.
-    expect(children).toHaveLength(94);
+    // 93 parts, less the two dropped `pipes`.
+    expect(children).toHaveLength(91);
     const oriented = {};
     for (const child of children) {
       const A = `${child.rotation_degrees ?? 0}${child.mirror ? `.${child.mirror}` : ""}`;
@@ -204,10 +204,10 @@ describe("registration tables", () => {
       generator: { "0": 1, "180": 2, "180.horizontal": 2 },
       gh: { "0": 3, "0.horizontal": 1, "180": 2, "270": 4, "270.horizontal": 1, "90": 2 },
       "long-barrier": { "180": 3, "180.horizontal": 1 },
-      "short-barrier": { "0": 4, "0.horizontal": 2 },
+      "short-barrier": { "0": 1, "0.horizontal": 1, "180": 1, "180.horizontal": 1 },
       "small-l": { "0": 1, "0.horizontal": 6, "180": 1, "180.horizontal": 5, "270.horizontal": 2, "90": 1, "90.horizontal": 3 },
       "small-l-flip": { "0": 1, "0.horizontal": 1, "180": 1, "180.horizontal": 1, "270": 1, "90": 1 },
-      tower: { "0": 2, "0.horizontal": 1 },
+      tower: { "0": 1, "0.horizontal": 1 },
     });
   });
 
@@ -223,10 +223,10 @@ describe("registration tables", () => {
       generator: { "0": 2, "0.horizontal": 2, "180.horizontal": 1 },
       gh: { "0.horizontal": 2, "180": 1, "180.horizontal": 3, "270.horizontal": 2, "90": 1, "90.horizontal": 4 },
       "long-barrier": { "0": 1, "0.horizontal": 3 },
-      "short-barrier": { "180": 2, "180.horizontal": 4 },
+      "short-barrier": { "0": 1, "0.horizontal": 1, "180": 1, "180.horizontal": 1 },
       "small-l": { "0": 5, "0.horizontal": 1, "180": 6, "180.horizontal": 1, "270": 3, "270.horizontal": 1, "90": 2 },
       "small-l-flip": { "0": 1, "0.horizontal": 1, "180": 1, "180.horizontal": 1, "270.horizontal": 1, "90.horizontal": 1 },
-      tower: { "180": 1, "180.horizontal": 2 },
+      tower: { "180.horizontal": 1, "180": 1 },
     });
   });
 

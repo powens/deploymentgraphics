@@ -122,8 +122,8 @@ const CANDIDATES = Object.fromEntries(
  */
 const CLASS_REFERENCE = {
   BigRect: ["bm-composite-bigrect-cd-ef-01-19f1adc57b", "R180"],
-  LongLine: ["bm-composite-longline-tower-3be6fa3536", "R0"],
-  LongLineTower: ["bm-composite-longlinetower-flip-06c4f02941", "R0.FX"],
+  LongLine: ["bm-composite-longline-tower-f4f8a17dd3", "R0"],
+  LongLineTower: ["bm-composite-longlinetower-flip-8131e82b8b", "R0.FX"],
   ShortLine: ["bm-composite-shortline-barrier-348db27c93", "R180"],
   SmallRect: ["bm-composite-smallrect-generator-44c45681fa", "R0"],
   Triangle: ["bm-composite-triangle-ab-corner-02-4b8322162e", "R90.FX"],

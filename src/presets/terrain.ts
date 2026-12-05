@@ -171,12 +171,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 16.872, y: 7.5 }, TR: { x: 13.372, y: 7.5 } },
+          corners: { TL: { x: 16.875, y: 7.25 }, TR: { x: 13.375, y: 7.25 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 10.622, y: 7.5 }, TR: { x: 7.122, y: 7.5 } },
+          corners: { TL: { x: 7.125, y: 6.25 }, TR: { x: 10.625, y: 6.25 } },
           mirror: false,
         },
         {
@@ -189,12 +189,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 43.128, y: 36.5 }, TR: { x: 46.628, y: 36.5 } },
+          corners: { TL: { x: 43.125, y: 36.75 }, TR: { x: 46.625, y: 36.75 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 49.378, y: 36.5 }, TR: { x: 52.878, y: 36.5 } },
+          corners: { TL: { x: 52.875, y: 37.75 }, TR: { x: 49.375, y: 37.75 } },
           mirror: false,
         },
       ],
@@ -371,10 +371,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 10.999,
-          y: 5.251,
+          x: 11,
+          y: 5.5,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 180,
           color: "indigo",
           mirror: false,
@@ -391,10 +391,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 47.002,
-          y: 36.249,
+          x: 47,
+          y: 36.5,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 0,
           color: "indigo",
           mirror: false,
@@ -542,16 +542,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 53.126, y: 30.252 },
-            TR: { x: 51.02, y: 27.457 },
+            TL: { x: 53.328, y: 30.104 },
+            TR: { x: 51.221, y: 27.309 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 49.365, y: 25.26 },
-            TR: { x: 47.258, y: 22.465 },
+            TL: { x: 48.258, y: 21.715 },
+            TR: { x: 50.365, y: 24.511 },
           },
           mirror: false,
         },
@@ -565,14 +565,14 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 6.874, y: 13.748 }, TR: { x: 8.98, y: 16.543 } },
+          corners: { TL: { x: 6.672, y: 13.896 }, TR: { x: 8.779, y: 16.691 } },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 10.635, y: 18.74 },
-            TR: { x: 12.742, y: 21.535 },
+            TL: { x: 11.742, y: 22.285 },
+            TR: { x: 9.635, y: 19.489 },
           },
           mirror: false,
         },
@@ -750,10 +750,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 49.991,
-          y: 24.509,
+          x: 49.993,
+          y: 24.759,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 233,
           color: "indigo",
           mirror: false,
@@ -770,10 +770,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 8.009,
-          y: 16.991,
+          x: 8.007,
+          y: 17.241,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 53,
           color: "indigo",
           mirror: false,
@@ -927,16 +927,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 38.836, y: 23.46 },
-            TR: { x: 36.982, y: 20.491 },
+            TL: { x: 42.36, y: 28.627 },
+            TR: { x: 40.506, y: 25.659 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 42.148, y: 28.76 },
-            TR: { x: 40.294, y: 25.792 },
+            TL: { x: 38.042, y: 19.829 },
+            TR: { x: 39.896, y: 22.797 },
           },
           mirror: false,
         },
@@ -951,16 +951,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 21.164, y: 20.54 },
-            TR: { x: 23.018, y: 23.509 },
+            TL: { x: 17.64, y: 15.373 },
+            TR: { x: 19.494, y: 18.341 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 17.852, y: 15.24 },
-            TR: { x: 19.706, y: 18.208 },
+            TL: { x: 21.958, y: 24.171 },
+            TR: { x: 20.104, y: 21.203 },
           },
           mirror: false,
         },
@@ -1138,10 +1138,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 39.411,
-          y: 22.845,
+          x: 39.413,
+          y: 23.096,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 238,
           color: "indigo",
           mirror: false,
@@ -1158,10 +1158,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 18.589,
-          y: 18.655,
+          x: 18.587,
+          y: 18.904,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 58,
           color: "indigo",
           mirror: false,
@@ -1291,12 +1291,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 13.625, y: 7.25 }, TR: { x: 10.125, y: 7.25 } },
+          corners: { TL: { x: 19.875, y: 7 }, TR: { x: 16.375, y: 7 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 19.875, y: 7.25 }, TR: { x: 16.375, y: 7.25 } },
+          corners: { TL: { x: 10.125, y: 6 }, TR: { x: 13.625, y: 6 } },
           mirror: false,
         },
         {
@@ -1309,12 +1309,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 46.375, y: 36.75 }, TR: { x: 49.875, y: 36.75 } },
+          corners: { TL: { x: 40.125, y: 37 }, TR: { x: 43.625, y: 37 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 40.125, y: 36.75 }, TR: { x: 43.625, y: 36.75 } },
+          corners: { TL: { x: 49.875, y: 38 }, TR: { x: 46.375, y: 38 } },
           mirror: false,
         },
         {
@@ -1489,10 +1489,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 13.998,
-          y: 5.001,
+          x: 14,
+          y: 5.25,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 180,
           color: "indigo",
           mirror: false,
@@ -1509,10 +1509,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 44.001,
-          y: 36.499,
+          x: 44,
+          y: 36.75,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 0,
           color: "indigo",
           mirror: false,
@@ -1658,22 +1658,22 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 48.75, y: 28.625 }, TR: { x: 48.75, y: 25.125 } },
+          corners: { TL: { x: 49, y: 34.875 }, TR: { x: 49, y: 31.375 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 48.75, y: 34.875 }, TR: { x: 48.75, y: 31.375 } },
+          corners: { TL: { x: 50, y: 25.125 }, TR: { x: 50, y: 28.625 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 11.25, y: 15.375 }, TR: { x: 11.25, y: 18.875 } },
+          corners: { TL: { x: 11, y: 9.125 }, TR: { x: 11, y: 12.625 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 11.25, y: 9.125 }, TR: { x: 11.25, y: 12.625 } },
+          corners: { TL: { x: 10, y: 18.875 }, TR: { x: 10, y: 15.375 } },
           mirror: false,
         },
         {
@@ -1863,10 +1863,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 48.748,
-          y: 28.748,
+          x: 48.75,
+          y: 29,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 270,
           color: "indigo",
           mirror: false,
@@ -1883,10 +1883,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 9.252,
-          y: 12.752,
+          x: 9.25,
+          y: 13,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 90,
           color: "indigo",
           mirror: false,
@@ -2030,12 +2030,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 49.625, y: 25.25 }, TR: { x: 46.125, y: 25.25 } },
+          corners: { TL: { x: 55.875, y: 25 }, TR: { x: 52.375, y: 25 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 55.875, y: 25.25 }, TR: { x: 52.375, y: 25.25 } },
+          corners: { TL: { x: 46.125, y: 24 }, TR: { x: 49.625, y: 24 } },
           mirror: false,
         },
         {
@@ -2048,12 +2048,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 10.375, y: 18.75 }, TR: { x: 13.875, y: 18.75 } },
+          corners: { TL: { x: 4.125, y: 19 }, TR: { x: 7.625, y: 19 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 4.125, y: 18.75 }, TR: { x: 7.625, y: 18.75 } },
+          corners: { TL: { x: 13.875, y: 20 }, TR: { x: 10.375, y: 20 } },
           mirror: false,
         },
       ],
@@ -2220,10 +2220,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 49.998,
-          y: 23.001,
+          x: 50,
+          y: 23.25,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 180,
           color: "indigo",
           mirror: false,
@@ -2240,10 +2240,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 8.001,
-          y: 18.498,
+          x: 8,
+          y: 18.75,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 0,
           color: "indigo",
           mirror: false,
@@ -2395,12 +2395,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 22.25, y: 36.372 }, TR: { x: 22.25, y: 39.872 } },
+          corners: { TL: { x: 22, y: 30.122 }, TR: { x: 22, y: 33.622 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 22.25, y: 30.122 }, TR: { x: 22.25, y: 33.622 } },
+          corners: { TL: { x: 21, y: 39.872 }, TR: { x: 21, y: 36.372 } },
           mirror: false,
         },
         {
@@ -2421,12 +2421,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 37.75, y: 7.628 }, TR: { x: 37.75, y: 4.128 } },
+          corners: { TL: { x: 38, y: 13.878 }, TR: { x: 38, y: 10.378 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 37.75, y: 13.878 }, TR: { x: 37.75, y: 10.378 } },
+          corners: { TL: { x: 39, y: 4.128 }, TR: { x: 39, y: 7.628 } },
           mirror: false,
         },
       ],
@@ -2593,10 +2593,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 20.252,
-          y: 33.749,
+          x: 20.25,
+          y: 33.997,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 90,
           color: "indigo",
           mirror: false,
@@ -2623,10 +2623,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 37.749,
-          y: 7.751,
+          x: 37.75,
+          y: 8.003,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 270,
           color: "indigo",
           mirror: false,
@@ -2772,16 +2772,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 18.304, y: 33.605 },
-            TR: { x: 16.825, y: 36.777 },
+            TL: { x: 20.719, y: 27.835 },
+            TR: { x: 19.24, y: 31.007 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 20.945, y: 27.941 },
-            TR: { x: 19.466, y: 31.113 },
+            TL: { x: 15.692, y: 36.249 },
+            TR: { x: 17.171, y: 33.077 },
           },
           mirror: false,
         },
@@ -2796,16 +2796,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 41.696, y: 10.395 },
-            TR: { x: 43.175, y: 7.223 },
+            TL: { x: 39.281, y: 16.165 },
+            TR: { x: 40.76, y: 12.993 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 39.055, y: 16.059 },
-            TR: { x: 40.534, y: 12.887 },
+            TL: { x: 44.308, y: 7.751 },
+            TR: { x: 42.829, y: 10.923 },
           },
           mirror: false,
         },
@@ -2982,9 +2982,9 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "gantry",
           x: 16.979,
-          y: 30.688,
+          y: 30.936,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 115,
           color: "indigo",
           mirror: false,
@@ -3002,9 +3002,9 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "gantry",
           x: 41.021,
-          y: 10.812,
+          y: 11.064,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 295,
           color: "indigo",
           mirror: false,
@@ -3151,17 +3151,14 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 23.242, y: 32.534 },
-            TR: { x: 26.439, y: 33.958 },
+            TL: { x: 17.431, y: 30.221 },
+            TR: { x: 20.628, y: 31.644 },
           },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 17.532, y: 29.992 },
-            TR: { x: 20.73, y: 31.416 },
-          },
+          corners: { TL: { x: 25.931, y: 35.1 }, TR: { x: 22.734, y: 33.676 } },
           mirror: false,
         },
         {
@@ -3175,17 +3172,14 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 36.758, y: 11.466 },
-            TR: { x: 33.561, y: 10.042 },
+            TL: { x: 42.569, y: 13.779 },
+            TR: { x: 39.372, y: 12.356 },
           },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 42.468, y: 14.008 },
-            TR: { x: 39.27, y: 12.584 },
-          },
+          corners: { TL: { x: 34.069, y: 8.9 }, TR: { x: 37.266, y: 10.324 } },
           mirror: false,
         },
         {
@@ -3357,10 +3351,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 20.581,
-          y: 31.638,
+          x: 20.579,
+          y: 31.889,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 24,
           color: "indigo",
           mirror: false,
@@ -3377,10 +3371,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 37.419,
-          y: 9.862,
+          x: 37.421,
+          y: 10.111,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 204,
           color: "indigo",
           mirror: false,
@@ -3526,12 +3520,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 49.25, y: 29.369 }, TR: { x: 49.25, y: 32.869 } },
+          corners: { TL: { x: 49, y: 23.119 }, TR: { x: 49, y: 26.619 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 49.25, y: 23.119 }, TR: { x: 49.25, y: 26.619 } },
+          corners: { TL: { x: 48, y: 32.869 }, TR: { x: 48, y: 29.369 } },
           mirror: false,
         },
         {
@@ -3552,12 +3546,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 10.75, y: 14.631 }, TR: { x: 10.75, y: 11.131 } },
+          corners: { TL: { x: 11, y: 20.881 }, TR: { x: 11, y: 17.381 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 10.75, y: 20.881 }, TR: { x: 10.75, y: 17.381 } },
+          corners: { TL: { x: 12, y: 11.131 }, TR: { x: 12, y: 14.631 } },
           mirror: false,
         },
       ],
@@ -3724,10 +3718,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 47.252,
-          y: 26.745,
+          x: 47.25,
+          y: 26.994,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 90,
           color: "indigo",
           mirror: false,
@@ -3754,10 +3748,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 10.749,
-          y: 14.755,
+          x: 10.75,
+          y: 15.006,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 270,
           color: "indigo",
           mirror: false,
@@ -3900,16 +3894,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 37.296, y: 17.538 },
-            TR: { x: 34.235, y: 15.841 },
+            TL: { x: 42.883, y: 20.349 },
+            TR: { x: 39.822, y: 18.652 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 42.762, y: 20.568 },
-            TR: { x: 39.701, y: 18.871 },
+            TL: { x: 34.841, y: 14.748 },
+            TR: { x: 37.902, y: 16.444 },
           },
           mirror: false,
         },
@@ -3924,16 +3918,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 22.704, y: 26.462 },
-            TR: { x: 25.765, y: 28.159 },
+            TL: { x: 17.117, y: 23.651 },
+            TR: { x: 20.178, y: 25.348 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 17.238, y: 23.432 },
-            TR: { x: 20.299, y: 25.129 },
+            TL: { x: 25.159, y: 29.252 },
+            TR: { x: 22.098, y: 27.556 },
           },
           mirror: false,
         },
@@ -4111,10 +4105,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 37.981,
-          y: 16.08,
+          x: 37.983,
+          y: 16.33,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 209,
           color: "indigo",
           mirror: false,
@@ -4131,10 +4125,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 20.019,
-          y: 25.42,
+          x: 20.017,
+          y: 25.67,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 29,
           color: "indigo",
           mirror: false,
@@ -4282,12 +4276,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 48.625, y: 22.25 }, TR: { x: 45.125, y: 22.25 } },
+          corners: { TL: { x: 54.875, y: 22 }, TR: { x: 51.375, y: 22 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 54.875, y: 22.25 }, TR: { x: 51.375, y: 22.25 } },
+          corners: { TL: { x: 45.125, y: 21 }, TR: { x: 48.625, y: 21 } },
           mirror: false,
         },
         {
@@ -4300,12 +4294,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 11.375, y: 21.75 }, TR: { x: 14.875, y: 21.75 } },
+          corners: { TL: { x: 5.125, y: 22 }, TR: { x: 8.625, y: 22 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 5.125, y: 21.75 }, TR: { x: 8.625, y: 21.75 } },
+          corners: { TL: { x: 14.875, y: 23 }, TR: { x: 11.375, y: 23 } },
           mirror: false,
         },
       ],
@@ -4482,10 +4476,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 48.999,
-          y: 20.001,
+          x: 49,
+          y: 20.25,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 180,
           color: "indigo",
           mirror: false,
@@ -4502,10 +4496,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 9.002,
-          y: 21.499,
+          x: 9,
+          y: 21.75,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 0,
           color: "indigo",
           mirror: false,
@@ -4648,12 +4642,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 50.372, y: 35.75 }, TR: { x: 53.872, y: 35.75 } },
+          corners: { TL: { x: 44.122, y: 36 }, TR: { x: 47.622, y: 36 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 44.122, y: 35.75 }, TR: { x: 47.622, y: 35.75 } },
+          corners: { TL: { x: 53.872, y: 37 }, TR: { x: 50.372, y: 37 } },
           mirror: false,
         },
         {
@@ -4666,12 +4660,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 9.628, y: 8.25 }, TR: { x: 6.128, y: 8.25 } },
+          corners: { TL: { x: 15.878, y: 8 }, TR: { x: 12.378, y: 8 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 15.878, y: 8.25 }, TR: { x: 12.378, y: 8.25 } },
+          corners: { TL: { x: 6.128, y: 7 }, TR: { x: 9.628, y: 7 } },
           mirror: false,
         },
         {
@@ -4856,10 +4850,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 47.999,
-          y: 35.499,
+          x: 47.997,
+          y: 35.75,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 0,
           color: "indigo",
           mirror: false,
@@ -4876,10 +4870,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 10.001,
-          y: 6.001,
+          x: 10.003,
+          y: 6.25,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 180,
           color: "indigo",
           mirror: false,
@@ -5019,12 +5013,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 46.625, y: 23.25 }, TR: { x: 43.125, y: 23.25 } },
+          corners: { TL: { x: 52.875, y: 23 }, TR: { x: 49.375, y: 23 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 52.875, y: 23.25 }, TR: { x: 49.375, y: 23.25 } },
+          corners: { TL: { x: 43.125, y: 22 }, TR: { x: 46.625, y: 22 } },
           mirror: false,
         },
         {
@@ -5037,12 +5031,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 13.375, y: 20.75 }, TR: { x: 16.875, y: 20.75 } },
+          corners: { TL: { x: 7.125, y: 21 }, TR: { x: 10.625, y: 21 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 7.125, y: 20.75 }, TR: { x: 10.625, y: 20.75 } },
+          corners: { TL: { x: 16.875, y: 22 }, TR: { x: 13.375, y: 22 } },
           mirror: false,
         },
         {
@@ -5217,10 +5211,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 46.999,
-          y: 21.002,
+          x: 47,
+          y: 21.25,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 180,
           color: "indigo",
           mirror: false,
@@ -5237,10 +5231,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 11.001,
-          y: 20.498,
+          x: 11,
+          y: 20.75,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 0,
           color: "indigo",
           mirror: false,
@@ -5401,12 +5395,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 13.25, y: 10.375 }, TR: { x: 13.25, y: 13.875 } },
+          corners: { TL: { x: 13, y: 4.125 }, TR: { x: 13, y: 7.625 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 13.25, y: 4.125 }, TR: { x: 13.25, y: 7.625 } },
+          corners: { TL: { x: 12, y: 13.875 }, TR: { x: 12, y: 10.375 } },
           mirror: false,
         },
         {
@@ -5416,12 +5410,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 46.75, y: 33.625 }, TR: { x: 46.75, y: 30.125 } },
+          corners: { TL: { x: 47, y: 39.875 }, TR: { x: 47, y: 36.375 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 46.75, y: 39.875 }, TR: { x: 46.75, y: 36.375 } },
+          corners: { TL: { x: 48, y: 30.125 }, TR: { x: 48, y: 33.625 } },
           mirror: false,
         },
       ],
@@ -5598,10 +5592,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 11.251,
-          y: 7.751,
+          x: 11.25,
+          y: 8,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 90,
           color: "indigo",
           mirror: false,
@@ -5618,10 +5612,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 46.749,
-          y: 33.748,
+          x: 46.75,
+          y: 34,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 270,
           color: "indigo",
           mirror: false,
@@ -5772,12 +5766,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 53.875, y: 24.25 }, TR: { x: 50.375, y: 24.25 } },
+          corners: { TL: { x: 53.878, y: 24 }, TR: { x: 50.378, y: 24 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 47.625, y: 24.25 }, TR: { x: 44.125, y: 24.25 } },
+          corners: { TL: { x: 44.128, y: 23 }, TR: { x: 47.628, y: 23 } },
           mirror: false,
         },
         {
@@ -5790,12 +5784,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 6.125, y: 19.75 }, TR: { x: 9.625, y: 19.75 } },
+          corners: { TL: { x: 6.122, y: 20 }, TR: { x: 9.622, y: 20 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 12.375, y: 19.75 }, TR: { x: 15.875, y: 19.75 } },
+          corners: { TL: { x: 15.872, y: 21 }, TR: { x: 12.372, y: 21 } },
           mirror: false,
         },
       ],
@@ -5972,10 +5966,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 48.001,
-          y: 22.001,
+          x: 48.003,
+          y: 22.25,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 180,
           color: "indigo",
           mirror: false,
@@ -5992,10 +5986,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 9.999,
-          y: 19.499,
+          x: 9.997,
+          y: 19.75,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 0,
           color: "indigo",
           mirror: false,
@@ -6143,12 +6137,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 49.75, y: 28.625 }, TR: { x: 49.75, y: 25.125 } },
+          corners: { TL: { x: 50, y: 34.875 }, TR: { x: 50, y: 31.375 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 49.75, y: 34.875 }, TR: { x: 49.75, y: 31.375 } },
+          corners: { TL: { x: 51, y: 25.125 }, TR: { x: 51, y: 28.625 } },
           mirror: false,
         },
         {
@@ -6161,12 +6155,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 10.25, y: 15.375 }, TR: { x: 10.25, y: 18.875 } },
+          corners: { TL: { x: 10, y: 9.125 }, TR: { x: 10, y: 12.625 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 10.25, y: 9.125 }, TR: { x: 10.25, y: 12.625 } },
+          corners: { TL: { x: 9, y: 18.875 }, TR: { x: 9, y: 15.375 } },
           mirror: false,
         },
       ],
@@ -6343,10 +6337,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 49.749,
-          y: 28.748,
+          x: 49.75,
+          y: 29,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 270,
           color: "indigo",
           mirror: false,
@@ -6363,10 +6357,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 8.252,
-          y: 12.752,
+          x: 8.25,
+          y: 13,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 90,
           color: "indigo",
           mirror: false,
@@ -6509,17 +6503,14 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 44.532, y: 19.74 },
-            TR: { x: 41.737, y: 17.633 },
+            TL: { x: 44.685, y: 19.542 },
+            TR: { x: 41.89, y: 17.436 },
           },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 39.541, y: 15.979 },
-            TR: { x: 36.746, y: 13.872 },
-          },
+          corners: { TL: { x: 37.5, y: 12.876 }, TR: { x: 40.296, y: 14.982 } },
           mirror: false,
         },
         {
@@ -6533,17 +6524,14 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 15.468, y: 24.26 },
-            TR: { x: 18.263, y: 26.367 },
+            TL: { x: 15.315, y: 24.458 },
+            TR: { x: 18.11, y: 26.564 },
           },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 20.459, y: 28.021 },
-            TR: { x: 23.254, y: 30.128 },
-          },
+          corners: { TL: { x: 22.5, y: 31.124 }, TR: { x: 19.704, y: 29.018 } },
           mirror: false,
         },
       ],
@@ -6720,10 +6708,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 40.241,
-          y: 14.759,
+          x: 40.243,
+          y: 15.009,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 217,
           color: "indigo",
           mirror: false,
@@ -6740,10 +6728,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 17.759,
-          y: 26.741,
+          x: 17.757,
+          y: 26.991,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 37,
           color: "indigo",
           mirror: false,
@@ -6883,16 +6871,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 35.334, y: 12.871 },
-            TR: { x: 32.188, y: 11.336 },
+            TL: { x: 41.061, y: 15.386 },
+            TR: { x: 37.915, y: 13.852 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 40.951, y: 15.611 },
-            TR: { x: 37.806, y: 14.076 },
+            TL: { x: 32.736, y: 10.213 },
+            TR: { x: 35.882, y: 11.747 },
           },
           mirror: false,
         },
@@ -6907,16 +6895,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 24.666, y: 31.129 },
-            TR: { x: 27.812, y: 32.664 },
+            TL: { x: 18.939, y: 28.614 },
+            TR: { x: 22.085, y: 30.148 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 19.049, y: 28.389 },
-            TR: { x: 22.194, y: 29.924 },
+            TL: { x: 27.264, y: 33.787 },
+            TR: { x: 24.118, y: 32.253 },
           },
           mirror: false,
         },
@@ -7094,10 +7082,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 36.006,
-          y: 11.325,
+          x: 36.008,
+          y: 11.575,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 206,
           color: "indigo",
           mirror: false,
@@ -7114,10 +7102,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 21.994,
-          y: 30.175,
+          x: 21.992,
+          y: 30.425,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 26,
           color: "indigo",
           mirror: false,
@@ -7259,12 +7247,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 9.747, y: 19.372 }, TR: { x: 9.747, y: 22.872 } },
+          corners: { TL: { x: 9.497, y: 13.122 }, TR: { x: 9.497, y: 16.622 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 9.747, y: 13.122 }, TR: { x: 9.747, y: 16.622 } },
+          corners: { TL: { x: 8.497, y: 22.872 }, TR: { x: 8.497, y: 19.372 } },
           mirror: false,
         },
         {
@@ -7278,16 +7266,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 50.253, y: 24.628 },
-            TR: { x: 50.253, y: 21.128 },
+            TL: { x: 50.503, y: 30.878 },
+            TR: { x: 50.503, y: 27.378 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 50.253, y: 30.878 },
-            TR: { x: 50.253, y: 27.378 },
+            TL: { x: 51.503, y: 21.128 },
+            TR: { x: 51.503, y: 24.628 },
           },
           mirror: false,
         },
@@ -7455,20 +7443,20 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 7.748,
-          y: 16.748,
+          x: 7.747,
+          y: 16.997,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 90,
           color: "indigo",
           mirror: false,
         },
         {
           type: "gantry",
-          x: 50.252,
-          y: 24.752,
+          x: 50.253,
+          y: 25.003,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 270,
           color: "indigo",
           mirror: false,
@@ -7631,15 +7619,15 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 28.979, y: 9.087 }, TR: { x: 26.259, y: 6.884 } },
+          corners: {
+            TL: { x: 33.993, y: 12.826 },
+            TR: { x: 31.273, y: 10.623 },
+          },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 33.836, y: 13.02 },
-            TR: { x: 31.116, y: 10.817 },
-          },
+          corners: { TL: { x: 27.045, y: 5.913 }, TR: { x: 29.765, y: 8.115 } },
           mirror: false,
         },
         {
@@ -7650,16 +7638,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 31.021, y: 34.913 },
-            TR: { x: 33.741, y: 37.116 },
+            TL: { x: 26.007, y: 31.174 },
+            TR: { x: 28.727, y: 33.377 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 26.164, y: 30.98 },
-            TR: { x: 28.884, y: 33.183 },
+            TL: { x: 32.955, y: 38.087 },
+            TR: { x: 30.235, y: 35.885 },
           },
           mirror: false,
         },
@@ -7845,10 +7833,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 29.674,
-          y: 7.925,
+          x: 29.677,
+          y: 8.175,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 219,
           color: "indigo",
           mirror: false,
@@ -7865,10 +7853,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 28.326,
-          y: 33.575,
+          x: 28.323,
+          y: 33.825,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 39,
           color: "indigo",
           mirror: false,
@@ -8012,16 +8000,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 24.305, y: 35.935 },
-            TR: { x: 25.152, y: 39.331 },
+            TL: { x: 22.551, y: 29.932 },
+            TR: { x: 23.398, y: 33.328 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 22.793, y: 29.871 },
-            TR: { x: 23.64, y: 33.267 },
+            TL: { x: 23.939, y: 39.634 },
+            TR: { x: 23.093, y: 36.238 },
           },
           mirror: false,
         },
@@ -8035,15 +8023,15 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 35.695, y: 8.065 }, TR: { x: 34.848, y: 4.669 } },
+          corners: {
+            TL: { x: 37.449, y: 14.068 },
+            TR: { x: 36.602, y: 10.672 },
+          },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 37.207, y: 14.129 },
-            TR: { x: 36.36, y: 10.733 },
-          },
+          corners: { TL: { x: 36.061, y: 4.366 }, TR: { x: 36.907, y: 7.762 } },
           mirror: false,
         },
         {
@@ -8218,20 +8206,20 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 22.004,
-          y: 33.594,
+          x: 22.003,
+          y: 33.843,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 76,
           color: "indigo",
           mirror: false,
         },
         {
           type: "gantry",
-          x: 35.996,
-          y: 7.906,
+          x: 35.997,
+          y: 8.157,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 256,
           color: "indigo",
           mirror: false,
@@ -8394,17 +8382,14 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 26.743, y: 10.291 },
-            TR: { x: 23.396, y: 9.268 },
+            TL: { x: 32.793, y: 11.879 },
+            TR: { x: 29.446, y: 10.856 },
           },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 32.72, y: 12.118 },
-            TR: { x: 29.373, y: 11.095 },
-          },
+          corners: { TL: { x: 23.761, y: 8.072 }, TR: { x: 27.108, y: 9.095 } },
           mirror: false,
         },
         {
@@ -8418,16 +8403,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 33.257, y: 33.709 },
-            TR: { x: 36.604, y: 34.732 },
+            TL: { x: 27.207, y: 32.121 },
+            TR: { x: 30.554, y: 33.144 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 27.28, y: 31.882 },
-            TR: { x: 30.627, y: 32.905 },
+            TL: { x: 36.239, y: 35.928 },
+            TR: { x: 32.892, y: 34.905 },
           },
           mirror: false,
         },
@@ -8605,10 +8590,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 27.348,
-          y: 8.488,
+          x: 27.35,
+          y: 8.737,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 197,
           color: "indigo",
           mirror: false,
@@ -8625,10 +8610,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 30.652,
-          y: 33.012,
+          x: 30.65,
+          y: 33.263,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 17,
           color: "indigo",
           mirror: false,
@@ -8771,14 +8756,17 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 39.187, y: 11.623 }, TR: { x: 37.23, y: 8.721 } },
+          corners: {
+            TL: { x: 42.889, y: 16.664 },
+            TR: { x: 40.932, y: 13.763 },
+          },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 42.682, y: 16.804 },
-            TR: { x: 40.724, y: 13.903 },
+            TL: { x: 38.266, y: 8.022 },
+            TR: { x: 40.223, y: 10.924 },
           },
           mirror: false,
         },
@@ -8790,16 +8778,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 20.813, y: 32.377 },
-            TR: { x: 22.77, y: 35.279 },
+            TL: { x: 17.111, y: 27.336 },
+            TR: { x: 19.068, y: 30.237 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 17.318, y: 27.196 },
-            TR: { x: 19.276, y: 30.097 },
+            TL: { x: 21.734, y: 35.978 },
+            TR: { x: 19.777, y: 33.076 },
           },
           mirror: false,
         },
@@ -8975,10 +8963,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 39.783,
-          y: 10.953,
+          x: 39.785,
+          y: 11.204,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 236,
           color: "indigo",
           mirror: false,
@@ -8995,10 +8983,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 18.217,
-          y: 30.547,
+          x: 18.215,
+          y: 30.796,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 56,
           color: "indigo",
           mirror: false,
@@ -9151,15 +9139,15 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 36.253, y: 5.628 }, TR: { x: 36.253, y: 2.128 } },
+          corners: {
+            TL: { x: 36.503, y: 11.878 },
+            TR: { x: 36.503, y: 8.378 },
+          },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 36.253, y: 11.878 },
-            TR: { x: 36.253, y: 8.378 },
-          },
+          corners: { TL: { x: 37.503, y: 2.128 }, TR: { x: 37.503, y: 5.628 } },
           mirror: false,
         },
         {
@@ -9173,16 +9161,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 23.747, y: 38.372 },
-            TR: { x: 23.747, y: 41.872 },
+            TL: { x: 23.497, y: 32.122 },
+            TR: { x: 23.497, y: 35.622 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 23.747, y: 32.122 },
-            TR: { x: 23.747, y: 35.622 },
+            TL: { x: 22.497, y: 41.872 },
+            TR: { x: 22.497, y: 38.372 },
           },
           mirror: false,
         },
@@ -9358,10 +9346,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 36.251,
-          y: 5.751,
+          x: 36.253,
+          y: 6.003,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 270,
           color: "indigo",
           mirror: false,
@@ -9378,10 +9366,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 21.748,
-          y: 35.749,
+          x: 21.747,
+          y: 35.997,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 90,
           color: "indigo",
           mirror: false,
@@ -9528,16 +9516,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 20.215, y: 39.815 },
-            TR: { x: 19.368, y: 36.419 },
+            TL: { x: 20.458, y: 39.757 },
+            TR: { x: 19.611, y: 36.361 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 18.703, y: 33.75 },
-            TR: { x: 17.856, y: 30.354 },
+            TL: { x: 19.069, y: 30.055 },
+            TR: { x: 19.916, y: 33.451 },
           },
           mirror: false,
         },
@@ -9551,14 +9539,14 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 39.785, y: 4.185 }, TR: { x: 40.632, y: 7.581 } },
+          corners: { TL: { x: 39.542, y: 4.243 }, TR: { x: 40.389, y: 7.639 } },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 41.297, y: 10.25 },
-            TR: { x: 42.144, y: 13.646 },
+            TL: { x: 40.931, y: 13.945 },
+            TR: { x: 40.084, y: 10.549 },
           },
           mirror: false,
         },
@@ -9734,10 +9722,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 19.004,
-          y: 33.594,
+          x: 19.006,
+          y: 33.845,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 256,
           color: "indigo",
           mirror: false,
@@ -9754,10 +9742,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 38.996,
-          y: 7.906,
+          x: 38.994,
+          y: 8.155,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 76,
           color: "indigo",
           mirror: false,
@@ -9897,15 +9885,15 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 28.744, y: 8.386 }, TR: { x: 26.269, y: 5.912 } },
+          corners: {
+            TL: { x: 33.34, y: 12.629 },
+            TR: { x: 30.866, y: 10.154 },
+          },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 33.164, y: 12.806 },
-            TR: { x: 30.689, y: 10.331 },
-          },
+          corners: { TL: { x: 27.153, y: 5.028 }, TR: { x: 29.628, y: 7.503 } },
           mirror: false,
         },
         {
@@ -9919,16 +9907,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 31.256, y: 35.614 },
-            TR: { x: 33.731, y: 38.088 },
+            TL: { x: 26.66, y: 31.371 },
+            TR: { x: 29.134, y: 33.846 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 26.836, y: 31.194 },
-            TR: { x: 29.311, y: 33.669 },
+            TL: { x: 32.847, y: 38.972 },
+            TR: { x: 30.372, y: 36.497 },
           },
           mirror: false,
         },
@@ -10104,10 +10092,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 29.422,
-          y: 7.402,
+          x: 29.424,
+          y: 7.652,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 225,
           color: "indigo",
           mirror: false,
@@ -10124,10 +10112,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 28.578,
-          y: 34.098,
+          x: 28.576,
+          y: 34.348,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 45,
           color: "indigo",
           mirror: false,
@@ -10276,17 +10264,14 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 23.242, y: 32.534 },
-            TR: { x: 26.439, y: 33.958 },
+            TL: { x: 17.431, y: 30.221 },
+            TR: { x: 20.628, y: 31.644 },
           },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 17.532, y: 29.992 },
-            TR: { x: 20.73, y: 31.416 },
-          },
+          corners: { TL: { x: 25.931, y: 35.1 }, TR: { x: 22.734, y: 33.676 } },
           mirror: false,
         },
         {
@@ -10297,17 +10282,14 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 36.758, y: 11.466 },
-            TR: { x: 33.561, y: 10.042 },
+            TL: { x: 42.569, y: 13.779 },
+            TR: { x: 39.372, y: 12.356 },
           },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 42.468, y: 14.008 },
-            TR: { x: 39.27, y: 12.584 },
-          },
+          corners: { TL: { x: 34.069, y: 8.9 }, TR: { x: 37.266, y: 10.324 } },
           mirror: false,
         },
       ],
@@ -10474,20 +10456,20 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 20.581,
-          y: 31.638,
+          x: 20.579,
+          y: 31.889,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 24,
           color: "indigo",
           mirror: false,
         },
         {
           type: "gantry",
-          x: 37.419,
-          y: 9.862,
+          x: 37.421,
+          y: 10.111,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 204,
           color: "indigo",
           mirror: false,
@@ -10656,12 +10638,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 22.25, y: 36.372 }, TR: { x: 22.25, y: 39.872 } },
+          corners: { TL: { x: 22, y: 30.122 }, TR: { x: 22, y: 33.622 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 22.25, y: 30.122 }, TR: { x: 22.25, y: 33.622 } },
+          corners: { TL: { x: 21, y: 39.872 }, TR: { x: 21, y: 36.372 } },
           mirror: false,
         },
         {
@@ -10682,12 +10664,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 37.75, y: 7.628 }, TR: { x: 37.75, y: 4.128 } },
+          corners: { TL: { x: 38, y: 13.878 }, TR: { x: 38, y: 10.378 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 37.75, y: 13.878 }, TR: { x: 37.75, y: 10.378 } },
+          corners: { TL: { x: 39, y: 4.128 }, TR: { x: 39, y: 7.628 } },
           mirror: false,
         },
       ],
@@ -10854,20 +10836,20 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 20.252,
-          y: 33.749,
+          x: 20.25,
+          y: 33.997,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 90,
           color: "indigo",
           mirror: false,
         },
         {
           type: "gantry",
-          x: 37.749,
-          y: 7.751,
+          x: 37.75,
+          y: 8.003,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 270,
           color: "indigo",
           mirror: false,
@@ -11034,17 +11016,14 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 18.363, y: 33.628 },
-            TR: { x: 16.829, y: 36.774 },
+            TL: { x: 20.878, y: 27.901 },
+            TR: { x: 19.344, y: 31.047 },
           },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 21.103, y: 28.011 },
-            TR: { x: 19.569, y: 31.157 },
-          },
+          corners: { TL: { x: 15.705, y: 36.226 }, TR: { x: 17.24, y: 33.08 } },
           mirror: false,
         },
         {
@@ -11058,17 +11037,14 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 41.637, y: 10.372 },
-            TR: { x: 43.171, y: 7.226 },
+            TL: { x: 39.122, y: 16.099 },
+            TR: { x: 40.656, y: 12.953 },
           },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 38.897, y: 15.989 },
-            TR: { x: 40.431, y: 12.843 },
-          },
+          corners: { TL: { x: 44.295, y: 7.774 }, TR: { x: 42.76, y: 10.92 } },
           mirror: false,
         },
         {
@@ -11253,10 +11229,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 17.068,
-          y: 30.706,
+          x: 17.067,
+          y: 30.954,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 116,
           color: "indigo",
           mirror: false,
@@ -11273,10 +11249,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 40.932,
-          y: 10.794,
+          x: 40.933,
+          y: 11.046,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 296,
           color: "indigo",
           mirror: false,
@@ -11419,15 +11395,15 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 27.05, y: 8.981 }, TR: { x: 24.254, y: 6.875 } },
+          corners: {
+            TL: { x: 32.192, y: 12.543 },
+            TR: { x: 29.396, y: 10.437 },
+          },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 32.041, y: 12.743 },
-            TR: { x: 29.246, y: 10.636 },
-          },
+          corners: { TL: { x: 25.007, y: 5.877 }, TR: { x: 27.802, y: 7.983 } },
           mirror: false,
         },
         {
@@ -11441,16 +11417,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 32.95, y: 35.019 },
-            TR: { x: 35.746, y: 37.125 },
+            TL: { x: 27.808, y: 31.457 },
+            TR: { x: 30.604, y: 33.563 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 27.959, y: 31.257 },
-            TR: { x: 30.754, y: 33.364 },
+            TL: { x: 34.993, y: 38.123 },
+            TR: { x: 32.198, y: 36.017 },
           },
           mirror: false,
         },
@@ -11626,10 +11602,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 27.748,
-          y: 7.76,
+          x: 27.75,
+          y: 8.01,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 217,
           color: "indigo",
           mirror: false,
@@ -11646,10 +11622,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 30.252,
-          y: 33.74,
+          x: 30.25,
+          y: 33.99,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 37,
           color: "indigo",
           mirror: false,
@@ -11804,30 +11780,30 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 36.717, y: 8.26 }, TR: { x: 35.073, y: 5.169 } },
+          corners: {
+            TL: { x: 39.872, y: 13.661 },
+            TR: { x: 38.228, y: 10.57 },
+          },
+          mirror: false,
+        },
+        {
+          type: "barricade",
+          corners: { TL: { x: 36.177, y: 4.582 }, TR: { x: 37.82, y: 7.673 } },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 39.651, y: 13.778 },
-            TR: { x: 38.008, y: 10.688 },
+            TL: { x: 20.128, y: 30.339 },
+            TR: { x: 21.772, y: 33.43 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 23.283, y: 35.74 },
-            TR: { x: 24.927, y: 38.831 },
-          },
-          mirror: false,
-        },
-        {
-          type: "barricade",
-          corners: {
-            TL: { x: 20.349, y: 30.222 },
-            TR: { x: 21.992, y: 33.312 },
+            TL: { x: 23.823, y: 39.418 },
+            TR: { x: 22.18, y: 36.327 },
           },
           mirror: false,
         },
@@ -12008,20 +11984,20 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 37.243,
-          y: 7.754,
+          x: 37.245,
+          y: 8.004,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 242,
           color: "indigo",
           mirror: false,
         },
         {
           type: "gantry",
-          x: 20.757,
-          y: 33.746,
+          x: 20.755,
+          y: 33.996,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 62,
           color: "indigo",
           mirror: false,
@@ -12180,12 +12156,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 46.75, y: 33.625 }, TR: { x: 46.75, y: 30.125 } },
+          corners: { TL: { x: 47, y: 39.875 }, TR: { x: 47, y: 36.375 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 46.75, y: 39.875 }, TR: { x: 46.75, y: 36.375 } },
+          corners: { TL: { x: 48, y: 30.125 }, TR: { x: 48, y: 33.625 } },
           mirror: false,
         },
         {
@@ -12198,12 +12174,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 13.25, y: 10.375 }, TR: { x: 13.25, y: 13.875 } },
+          corners: { TL: { x: 13, y: 4.125 }, TR: { x: 13, y: 7.625 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 13.25, y: 4.125 }, TR: { x: 13.25, y: 7.625 } },
+          corners: { TL: { x: 12, y: 13.875 }, TR: { x: 12, y: 10.375 } },
           mirror: false,
         },
         {
@@ -12388,10 +12364,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 46.749,
-          y: 33.748,
+          x: 46.75,
+          y: 34,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 270,
           color: "indigo",
           mirror: false,
@@ -12408,10 +12384,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 11.251,
-          y: 7.751,
+          x: 11.25,
+          y: 8,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 90,
           color: "indigo",
           mirror: false,
@@ -12557,16 +12533,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 12.633, y: 20.737 },
-            TR: { x: 14.74, y: 23.532 },
+            TL: { x: 8.672, y: 15.896 },
+            TR: { x: 10.779, y: 18.691 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 8.872, y: 15.746 },
-            TR: { x: 10.979, y: 18.541 },
+            TL: { x: 13.742, y: 24.285 },
+            TR: { x: 11.635, y: 21.489 },
           },
           mirror: false,
         },
@@ -12581,16 +12557,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 47.367, y: 23.263 },
-            TR: { x: 45.26, y: 20.468 },
+            TL: { x: 51.328, y: 28.104 },
+            TR: { x: 49.221, y: 25.309 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 51.128, y: 28.254 },
-            TR: { x: 49.021, y: 25.459 },
+            TL: { x: 46.258, y: 19.715 },
+            TR: { x: 48.365, y: 22.511 },
           },
           mirror: false,
         },
@@ -12763,10 +12739,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 10.009,
-          y: 18.991,
+          x: 10.007,
+          y: 19.241,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 53,
           color: "indigo",
           mirror: false,
@@ -12783,10 +12759,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 47.991,
-          y: 22.509,
+          x: 47.993,
+          y: 22.759,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 233,
           color: "indigo",
           mirror: false,
@@ -12956,32 +12932,32 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 45.253, y: 25.628 },
-            TR: { x: 45.253, y: 22.128 },
+            TL: { x: 45.503, y: 31.878 },
+            TR: { x: 45.503, y: 28.378 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 45.253, y: 31.878 },
-            TR: { x: 45.253, y: 28.378 },
+            TL: { x: 46.503, y: 22.128 },
+            TR: { x: 46.503, y: 25.628 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 14.747, y: 18.372 },
-            TR: { x: 14.747, y: 21.872 },
+            TL: { x: 14.497, y: 12.122 },
+            TR: { x: 14.497, y: 15.622 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 14.747, y: 12.122 },
-            TR: { x: 14.747, y: 15.622 },
+            TL: { x: 13.497, y: 21.872 },
+            TR: { x: 13.497, y: 18.372 },
           },
           mirror: false,
         },
@@ -13149,10 +13125,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 45.252,
-          y: 25.752,
+          x: 45.253,
+          y: 26.003,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 270,
           color: "indigo",
           mirror: false,
@@ -13169,10 +13145,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 12.748,
-          y: 15.748,
+          x: 12.747,
+          y: 15.997,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 90,
           color: "indigo",
           mirror: false,
@@ -13316,30 +13292,30 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 28.954, y: 9.184 },
-            TR: { x: 32.301, y: 10.208 },
-          },
-          mirror: false,
-        },
-        {
-          type: "barricade",
-          corners: { TL: { x: 22.977, y: 7.357 }, TR: { x: 26.324, y: 8.38 } },
+          corners: { TL: { x: 22.904, y: 7.596 }, TR: { x: 26.251, y: 8.619 } },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 31.046, y: 34.816 },
-            TR: { x: 27.699, y: 33.792 },
+            TL: { x: 31.935, y: 11.403 },
+            TR: { x: 28.588, y: 10.38 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 37.023, y: 36.643 },
-            TR: { x: 33.676, y: 35.62 },
+            TL: { x: 37.096, y: 36.404 },
+            TR: { x: 33.749, y: 35.381 },
+          },
+          mirror: false,
+        },
+        {
+          type: "barricade",
+          corners: {
+            TL: { x: 28.065, y: 32.597 },
+            TR: { x: 31.412, y: 33.62 },
           },
           mirror: false,
         },
@@ -13523,10 +13499,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 26.348,
-          y: 8.488,
+          x: 26.346,
+          y: 8.739,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 17,
           color: "indigo",
           mirror: false,
@@ -13543,10 +13519,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 31.652,
-          y: 33.012,
+          x: 31.654,
+          y: 33.261,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 197,
           color: "indigo",
           mirror: false,
@@ -13695,15 +13671,15 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 29.174, y: 7.711 },
-            TR: { x: 31.734, y: 10.098 },
-          },
+          corners: { TL: { x: 24.433, y: 3.631 }, TR: { x: 26.992, y: 6.018 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 24.603, y: 3.448 }, TR: { x: 27.163, y: 5.835 } },
+          corners: {
+            TL: { x: 30.881, y: 11.012 },
+            TR: { x: 28.322, y: 8.625 },
+          },
           mirror: false,
         },
         {
@@ -13717,16 +13693,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 30.826, y: 36.289 },
-            TR: { x: 28.266, y: 33.902 },
+            TL: { x: 35.567, y: 40.369 },
+            TR: { x: 33.008, y: 37.982 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 35.397, y: 40.552 },
-            TR: { x: 32.837, y: 38.165 },
+            TL: { x: 29.119, y: 32.988 },
+            TR: { x: 31.678, y: 35.375 },
           },
           mirror: false,
         },
@@ -13894,10 +13870,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 26.489,
-          y: 6.254,
+          x: 26.486,
+          y: 6.504,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 43,
           color: "indigo",
           mirror: false,
@@ -13914,10 +13890,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 31.511,
-          y: 35.246,
+          x: 31.514,
+          y: 35.496,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 223,
           color: "indigo",
           mirror: false,
@@ -14076,16 +14052,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 39.474, y: 36.383 },
-            TR: { x: 41.724, y: 39.065 },
+            TL: { x: 35.265, y: 31.756 },
+            TR: { x: 37.515, y: 34.437 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 35.457, y: 31.596 },
-            TR: { x: 37.706, y: 34.277 },
+            TL: { x: 40.766, y: 39.868 },
+            TR: { x: 38.517, y: 37.187 },
           },
           mirror: false,
         },
@@ -14099,15 +14075,15 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 20.526, y: 7.617 }, TR: { x: 18.276, y: 4.935 } },
+          corners: {
+            TL: { x: 24.735, y: 12.244 },
+            TR: { x: 22.485, y: 9.563 },
+          },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 24.543, y: 12.404 },
-            TR: { x: 22.294, y: 9.723 },
-          },
+          corners: { TL: { x: 19.234, y: 4.132 }, TR: { x: 21.483, y: 6.813 } },
           mirror: false,
         },
       ],
@@ -14274,10 +14250,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 36.826,
-          y: 34.723,
+          x: 36.824,
+          y: 34.973,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 50,
           color: "indigo",
           mirror: false,
@@ -14294,10 +14270,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 21.174,
-          y: 6.777,
+          x: 21.176,
+          y: 7.027,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 230,
           color: "indigo",
           mirror: false,
@@ -14461,12 +14437,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 41.75, y: 20.628 }, TR: { x: 41.75, y: 17.128 } },
+          corners: { TL: { x: 42, y: 26.878 }, TR: { x: 42, y: 23.378 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 41.75, y: 26.878 }, TR: { x: 41.75, y: 23.378 } },
+          corners: { TL: { x: 43, y: 17.128 }, TR: { x: 43, y: 20.628 } },
           mirror: false,
         },
         {
@@ -14476,12 +14452,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 18.25, y: 23.372 }, TR: { x: 18.25, y: 26.872 } },
+          corners: { TL: { x: 18, y: 17.122 }, TR: { x: 18, y: 20.622 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 18.25, y: 17.122 }, TR: { x: 18.25, y: 20.622 } },
+          corners: { TL: { x: 17, y: 26.872 }, TR: { x: 17, y: 23.372 } },
           mirror: false,
         },
       ],
@@ -14658,10 +14634,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 41.748,
-          y: 20.751,
+          x: 41.75,
+          y: 21.003,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 270,
           color: "indigo",
           mirror: false,
@@ -14678,10 +14654,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 16.251,
-          y: 20.749,
+          x: 16.25,
+          y: 20.997,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 90,
           color: "indigo",
           mirror: false,
@@ -14827,15 +14803,15 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 38.747, y: 7.622 }, TR: { x: 38.747, y: 4.122 } },
+          corners: {
+            TL: { x: 38.997, y: 13.872 },
+            TR: { x: 38.997, y: 10.372 },
+          },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 38.747, y: 13.872 },
-            TR: { x: 38.747, y: 10.372 },
-          },
+          corners: { TL: { x: 39.997, y: 4.122 }, TR: { x: 39.997, y: 7.622 } },
           mirror: false,
         },
         {
@@ -14849,16 +14825,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 21.253, y: 36.378 },
-            TR: { x: 21.253, y: 39.878 },
+            TL: { x: 21.003, y: 30.128 },
+            TR: { x: 21.003, y: 33.628 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 21.253, y: 30.128 },
-            TR: { x: 21.253, y: 33.628 },
+            TL: { x: 20.003, y: 39.878 },
+            TR: { x: 20.003, y: 36.378 },
           },
           mirror: false,
         },
@@ -15044,10 +15020,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 38.745,
-          y: 7.745,
+          x: 38.747,
+          y: 7.997,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 270,
           color: "indigo",
           mirror: false,
@@ -15064,10 +15040,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 19.255,
-          y: 33.754,
+          x: 19.253,
+          y: 34.003,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 90,
           color: "indigo",
           mirror: false,
@@ -15218,17 +15194,14 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 11.381, y: 26.978 },
-            TR: { x: 8.235, y: 25.444 },
+            TL: { x: 17.108, y: 29.493 },
+            TR: { x: 13.962, y: 27.959 },
           },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 16.999, y: 29.718 },
-            TR: { x: 13.853, y: 28.184 },
-          },
+          corners: { TL: { x: 8.783, y: 24.32 }, TR: { x: 11.929, y: 25.854 } },
           mirror: false,
         },
         {
@@ -15242,16 +15215,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 48.619, y: 17.022 },
-            TR: { x: 51.765, y: 18.556 },
+            TL: { x: 42.892, y: 14.507 },
+            TR: { x: 46.038, y: 16.041 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 43.001, y: 14.282 },
-            TR: { x: 46.147, y: 15.816 },
+            TL: { x: 51.217, y: 19.68 },
+            TR: { x: 48.071, y: 18.146 },
           },
           mirror: false,
         },
@@ -15429,10 +15402,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 12.053,
-          y: 25.433,
+          x: 12.055,
+          y: 25.682,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 206,
           color: "indigo",
           mirror: false,
@@ -15449,10 +15422,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 45.947,
-          y: 16.067,
+          x: 45.945,
+          y: 16.318,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 26,
           color: "indigo",
           mirror: false,
@@ -15595,14 +15568,14 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 39.146, y: 14.241 },
-            TR: { x: 37.04, y: 11.445 },
+            TL: { x: 39.347, y: 14.093 },
+            TR: { x: 37.241, y: 11.297 },
           },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 35.385, y: 9.249 }, TR: { x: 33.278, y: 6.454 } },
+          corners: { TL: { x: 34.278, y: 5.704 }, TR: { x: 36.385, y: 8.499 } },
           mirror: false,
         },
         {
@@ -15616,16 +15589,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 20.874, y: 29.748 },
-            TR: { x: 22.98, y: 32.543 },
+            TL: { x: 20.672, y: 29.896 },
+            TR: { x: 22.779, y: 32.691 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 24.635, y: 34.74 },
-            TR: { x: 26.742, y: 37.535 },
+            TL: { x: 25.742, y: 38.285 },
+            TR: { x: 23.635, y: 35.489 },
           },
           mirror: false,
         },
@@ -15801,10 +15774,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 36.01,
-          y: 8.498,
+          x: 36.013,
+          y: 8.748,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 233,
           color: "indigo",
           mirror: false,
@@ -15821,10 +15794,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 22.009,
-          y: 32.991,
+          x: 22.007,
+          y: 33.241,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 53,
           color: "indigo",
           mirror: false,
@@ -15973,12 +15946,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 16.25, y: 38.372 }, TR: { x: 16.25, y: 41.872 } },
+          corners: { TL: { x: 16, y: 32.122 }, TR: { x: 16, y: 35.622 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 16.25, y: 32.122 }, TR: { x: 16.25, y: 35.622 } },
+          corners: { TL: { x: 15, y: 41.872 }, TR: { x: 15, y: 38.372 } },
           mirror: false,
         },
         {
@@ -15988,12 +15961,12 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 43.75, y: 5.628 }, TR: { x: 43.75, y: 2.128 } },
+          corners: { TL: { x: 44, y: 11.878 }, TR: { x: 44, y: 8.378 } },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: { TL: { x: 43.75, y: 11.878 }, TR: { x: 43.75, y: 8.378 } },
+          corners: { TL: { x: 45, y: 2.128 }, TR: { x: 45, y: 5.628 } },
           mirror: false,
         },
         {
@@ -16175,10 +16148,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 14.251,
-          y: 35.748,
+          x: 14.25,
+          y: 35.997,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 90,
           color: "indigo",
           mirror: false,
@@ -16195,10 +16168,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 43.749,
-          y: 5.752,
+          x: 43.75,
+          y: 6.003,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 270,
           color: "indigo",
           mirror: false,
@@ -16339,15 +16312,15 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "barricade",
-          corners: { TL: { x: 43.253, y: 9.58 }, TR: { x: 40.031, y: 8.213 } },
+          corners: {
+            TL: { x: 49.103, y: 11.792 },
+            TR: { x: 45.882, y: 10.425 },
+          },
           mirror: false,
         },
         {
           type: "barricade",
-          corners: {
-            TL: { x: 49.006, y: 12.022 },
-            TR: { x: 45.784, y: 10.655 },
-          },
+          corners: { TL: { x: 40.519, y: 7.062 }, TR: { x: 43.741, y: 8.43 } },
           mirror: false,
         },
         {
@@ -16361,16 +16334,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 16.747, y: 34.42 },
-            TR: { x: 19.969, y: 35.787 },
+            TL: { x: 10.897, y: 32.208 },
+            TR: { x: 14.118, y: 33.575 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 10.994, y: 31.978 },
-            TR: { x: 14.216, y: 33.345 },
+            TL: { x: 19.481, y: 36.938 },
+            TR: { x: 16.259, y: 35.57 },
           },
           mirror: false,
         },
@@ -16538,10 +16511,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 43.907,
-          y: 7.948,
+          x: 43.909,
+          y: 8.197,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 203,
           color: "indigo",
           mirror: false,
@@ -16558,10 +16531,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 14.093,
-          y: 33.552,
+          x: 14.091,
+          y: 33.803,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 23,
           color: "indigo",
           mirror: false,
@@ -16725,16 +16698,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 44.365, y: 21.756 },
-            TR: { x: 42.259, y: 18.961 },
+            TL: { x: 48.326, y: 26.597 },
+            TR: { x: 46.22, y: 23.802 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 48.127, y: 26.748 },
-            TR: { x: 46.02, y: 23.953 },
+            TL: { x: 43.257, y: 18.209 },
+            TR: { x: 45.364, y: 21.004 },
           },
           mirror: false,
         },
@@ -16749,16 +16722,16 @@ export const gwTerrain: TerrainConfig = {
         {
           type: "barricade",
           corners: {
-            TL: { x: 15.635, y: 22.244 },
-            TR: { x: 17.741, y: 25.039 },
+            TL: { x: 11.674, y: 17.403 },
+            TR: { x: 13.78, y: 20.198 },
           },
           mirror: false,
         },
         {
           type: "barricade",
           corners: {
-            TL: { x: 11.873, y: 17.252 },
-            TR: { x: 13.98, y: 20.047 },
+            TL: { x: 16.743, y: 25.791 },
+            TR: { x: 14.636, y: 22.996 },
           },
           mirror: false,
         },
@@ -16936,10 +16909,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 44.99,
-          y: 21.002,
+          x: 44.992,
+          y: 21.253,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 233,
           color: "indigo",
           mirror: false,
@@ -16956,10 +16929,10 @@ export const gwTerrain: TerrainConfig = {
         },
         {
           type: "gantry",
-          x: 13.01,
-          y: 20.498,
+          x: 13.008,
+          y: 20.747,
           width: 2,
-          height: 2.5,
+          height: 2,
           rotation: 53,
           color: "indigo",
           mirror: false,
